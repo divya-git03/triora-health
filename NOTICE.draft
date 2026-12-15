@@ -1,0 +1,18 @@
+DRAFT ONLY — NOT AN APACHE NOTICE FILE FOR DISTRIBUTION
+
+No third-party source code is confirmed as copied into the proposed TRIORA
+source set. The current scan found no explicit upstream or copied-code
+attribution, but it was not a source-to-source similarity analysis. Do not
+publish this draft as a final NOTICE.
+
+Python packages in `requirements-py312.lock` are separate dependencies and are
+not vendored by this project. Their package-specific notices and bundled
+component licenses must be preserved if a future distribution includes their
+source or binaries. See `THIRD_PARTY_NOTICES.md` and
+`TRIORA_DEPENDENCY_LICENSE_AUDIT.md`.
+
+If the source review identifies copied third-party code, add only verified
+copyright and attribution notices required for those exact components. If no
+such code is identified after review, Apache-2.0 does not require inventing
+third-party NOTICE content; decide whether a project NOTICE is needed based on
+the final source inventory.

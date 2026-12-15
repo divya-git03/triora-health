@@ -1,0 +1,187 @@
+{
+  "catalog_version": "1",
+  "schemas": {
+    "pcos": {
+      "pcos-source-v1": {
+        "required_columns": [
+          "Sl. No", "Patient File No.", "PCOS (Y/N)", "Age (yrs)", "Weight (Kg)",
+          "Height(Cm)", "BMI", "Blood Group", "Pulse rate(bpm)", "RR (breaths/min)",
+          "Hb(g/dl)", "Cycle(R/I)", "Cycle length(days)", "Marraige Status (Yrs)",
+          "Pregnant(Y/N)", "No. of aborptions", "FSH(mIU/mL)", "LH(mIU/mL)", "FSH/LH",
+          "Hip(inch)", "Waist(inch)", "Waist:Hip Ratio", "TSH (mIU/L)", "AMH(ng/mL)",
+          "PRL(ng/mL)", "Vit D3 (ng/mL)", "PRG(ng/mL)", "RBS(mg/dl)", "Weight gain(Y/N)",
+          "hair growth(Y/N)", "Skin darkening (Y/N)", "Hair loss(Y/N)", "Pimples(Y/N)",
+          "Fast food (Y/N)", "Reg.Exercise(Y/N)", "BP _Systolic (mmHg)",
+          "BP _Diastolic (mmHg)", "Follicle No. (L)", "Follicle No. (R)",
+          "Avg. F size (L) (mm)", "Avg. F size (R) (mm)", "Endometrium (mm)",
+          "I   beta-HCG(mIU/mL)", "II    beta-HCG(mIU/mL)", "AMH(ng/mL).1"
+        ],
+        "roles": {
+          "identifier": ["Sl. No", "Patient File No."],
+          "target_unvalidated": ["PCOS (Y/N)"],
+          "continuous": [
+            "Age (yrs)", "Weight (Kg)", "Height(Cm)", "BMI", "Pulse rate(bpm)",
+            "RR (breaths/min)", "Hb(g/dl)", "Cycle length(days)", "Marraige Status (Yrs)",
+            "FSH(mIU/mL)", "LH(mIU/mL)", "FSH/LH", "Hip(inch)", "Waist(inch)",
+            "Waist:Hip Ratio", "TSH (mIU/L)", "AMH(ng/mL)", "PRL(ng/mL)",
+            "Vit D3 (ng/mL)", "PRG(ng/mL)", "RBS(mg/dl)", "BP _Systolic (mmHg)",
+            "BP _Diastolic (mmHg)", "Avg. F size (L) (mm)", "Avg. F size (R) (mm)",
+            "Endometrium (mm)", "I   beta-HCG(mIU/mL)", "II    beta-HCG(mIU/mL)",
+            "AMH(ng/mL).1"
+          ],
+          "count": ["No. of aborptions", "Follicle No. (L)", "Follicle No. (R)"],
+          "categorical": [
+            "Blood Group", "Cycle(R/I)", "Pregnant(Y/N)", "Weight gain(Y/N)",
+            "hair growth(Y/N)", "Skin darkening (Y/N)", "Hair loss(Y/N)",
+            "Pimples(Y/N)", "Fast food (Y/N)", "Reg.Exercise(Y/N)"
+          ],
+          "ordinal": [],
+          "potential_leakage": []
+        },
+        "allowed_values": {
+          "PCOS (Y/N)": [0, 1],
+          "Pregnant(Y/N)": [0, 1],
+          "Weight gain(Y/N)": [0, 1],
+          "hair growth(Y/N)": [0, 1],
+          "Skin darkening (Y/N)": [0, 1],
+          "Hair loss(Y/N)": [0, 1],
+          "Pimples(Y/N)": [0, 1],
+          "Fast food (Y/N)": [0, 1],
+          "Reg.Exercise(Y/N)": [0, 1]
+        },
+        "field_notes": {
+          "PCOS (Y/N)": "Source-label semantics, provenance, and classification criteria are unverified. It may be used only for explicitly exploratory stratification; 0 and 1 are not asserted to mean clinical control or PCOS groups."
+        }
+      }
+    },
+    "thyroid": {
+      "thyroid0387-corrected-v1": {
+        "required_columns": [
+          "age", "sex", "on_thyroxine", "query_on_thyroxine",
+          "on_antithyroid_medication", "sick", "pregnant", "thyroid_surgery",
+          "I131_treatment", "query_hypothyroid", "query_hyperthyroid", "lithium",
+          "goitre", "tumor", "hypopituitary", "psych", "TSH_measured", "TSH",
+          "T3_measured", "T3", "TT4_measured", "TT4", "T4U_measured", "T4U",
+          "FTI_measured", "FTI", "TBG_measured", "TBG", "referral_source",
+          "Diagnosis", "Comment_Status"
+        ],
+        "roles": {
+          "identifier": [],
+          "target_unvalidated": ["Diagnosis", "Comment_Status"],
+          "continuous": ["age", "TSH", "T3", "TT4", "T4U", "FTI", "TBG"],
+          "count": [],
+          "categorical": [
+            "sex", "on_thyroxine", "query_on_thyroxine",
+            "on_antithyroid_medication", "sick", "pregnant", "thyroid_surgery",
+            "I131_treatment", "query_hypothyroid", "query_hyperthyroid", "lithium",
+            "goitre", "tumor", "hypopituitary", "psych", "TSH_measured",
+            "T3_measured", "TT4_measured", "T4U_measured", "FTI_measured",
+            "TBG_measured", "referral_source"
+          ],
+          "ordinal": [],
+          "potential_leakage": []
+        },
+        "allowed_values": {
+          "sex": ["F", "M"],
+          "on_thyroxine": ["f", "t"],
+          "query_on_thyroxine": ["f", "t"],
+          "on_antithyroid_medication": ["f", "t"],
+          "sick": ["f", "t"],
+          "pregnant": ["f", "t"],
+          "thyroid_surgery": ["f", "t"],
+          "I131_treatment": ["f", "t"],
+          "query_hypothyroid": ["f", "t"],
+          "query_hyperthyroid": ["f", "t"],
+          "lithium": ["f", "t"],
+          "goitre": ["f", "t"],
+          "tumor": ["f", "t"],
+          "hypopituitary": ["f", "t"],
+          "psych": ["f", "t"],
+          "TSH_measured": ["f", "t"],
+          "T3_measured": ["f", "t"],
+          "TT4_measured": ["f", "t"],
+          "T4U_measured": ["f", "t"],
+          "FTI_measured": ["f", "t"],
+          "TBG_measured": ["f", "t"],
+          "referral_source": ["WEST", "STMW", "SVHC", "SVI", "SVHD", "other"],
+          "Comment_Status": ["No_comment", "Has_comment"]
+        },
+        "patterns": {
+          "Diagnosis": "^(?:-|[A-T]+(?:\\|[A-T]+)?)$"
+        }
+      }
+    },
+    "endometriosis": {
+      "endometriosis-v1": {
+        "required_columns": [
+          "Age", "BMI", "Cycle_Length", "Age_of_Menarche",
+          "Dysmenorrhea_Score", "Pelvic_Pain_Score", "Dyspareunia_Score",
+          "Dyschezia_Score", "Urinary_Symptoms_Score", "Family_History",
+          "Infertility_Status", "CA_125_Level", "CRP_Level",
+          "Mental_Health_Score", "Endometriosis_Stage"
+        ],
+        "roles": {
+          "identifier": [],
+          "target_unvalidated": ["Endometriosis_Stage"],
+          "continuous": [
+            "Age", "BMI", "Cycle_Length", "Age_of_Menarche",
+            "CA_125_Level", "CRP_Level"
+          ],
+          "count": [],
+          "categorical": ["Family_History", "Infertility_Status"],
+          "ordinal": [
+            "Dysmenorrhea_Score", "Pelvic_Pain_Score", "Dyspareunia_Score",
+            "Dyschezia_Score", "Urinary_Symptoms_Score", "Mental_Health_Score"
+          ],
+          "potential_leakage": [
+            "Dysmenorrhea_Score", "Pelvic_Pain_Score", "Dyspareunia_Score",
+            "Dyschezia_Score", "Urinary_Symptoms_Score", "CA_125_Level",
+            "CRP_Level", "Family_History", "Infertility_Status",
+            "Mental_Health_Score"
+          ]
+        },
+        "allowed_values": {
+          "Family_History": [0, 1],
+          "Infertility_Status": [0, 1],
+          "Endometriosis_Stage": [0, 1]
+        }
+      }
+    },
+    "adenomyosis": {
+      "adenomyosis-source-v1": {
+        "required_columns": [
+          "serial no.", "cr no.", "age", "parity", "HMB duration",
+          "dysmenorrhoea", "dyspareunia", "infertility", "chronic pelvic pain",
+          "other symptoms", "DM", "HTN", "hypothyroidism", "hemoglobin",
+          "blood transfusion", "past hormone therapy", "surgery done",
+          "H-topography", "H-type", "H-extent", "H-size", "H-total",
+          "U-topography", "U-type", "U-extent", "U-size", "U-total"
+        ],
+        "roles": {
+          "identifier": ["serial no.", "cr no."],
+          "target_unvalidated": [],
+          "continuous": ["age", "hemoglobin"],
+          "count": [],
+          "categorical": [
+            "parity", "HMB duration", "dysmenorrhoea", "dyspareunia",
+            "infertility", "chronic pelvic pain", "other symptoms", "DM", "HTN",
+            "hypothyroidism", "blood transfusion", "past hormone therapy",
+            "surgery done", "H-topography", "H-type", "H-extent", "H-size",
+            "H-total", "U-topography", "U-type", "U-extent", "U-size", "U-total"
+          ],
+          "ordinal": [],
+          "potential_leakage": []
+        },
+        "allowed_values": {
+          "dyspareunia": ["yes", "no"],
+          "infertility": ["yes", "no"],
+          "DM": ["yes", "no"],
+          "HTN": ["yes", "no"],
+          "hypothyroidism": ["yes", "no"],
+          "blood transfusion": ["yes", "no"],
+          "past hormone therapy": ["yes", "no"]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+DRAFT ONLY — NOT AN EFFECTIVE SOFTWARE LICENSE
+
+Proposed project license: Apache License, Version 2.0 (SPDX: Apache-2.0).
+
+This draft grants no permission. Do not rename it to `LICENSE`, publish it as
+an active license, or rely on it until the release blockers below are closed.
+
+Proposed scope: TRIORA software and documentation files that are explicitly
+approved for release. This license would not grant rights to the original
+PCOS, thyroid, endometriosis, or adenomyosis datasets, their derived records,
+historical research outputs, or separately licensed dependencies.
+
+Copyright notice field still requiring maintainer choice:
+
+    Copyright 2026 [COPYRIGHT HOLDER NAME OR AUTHORIZED ENTITY]
+
+Before activation:
+
+1. The maintainer must review and explicitly approve every AI-assisted source
+   file listed in `TRIORA_FINAL_SOURCE_PROVENANCE.md`.
+2. The maintainer must confirm no copied or adapted third-party code is
+   present, or resolve all such provenance, license, and attribution duties.
+3. The copyright holder's name/entity must be supplied and authorized.
+4. The final `NOTICE` decision must be made from verified source-code
+   attribution evidence.
+5. Replace this draft with the complete, unmodified Apache-2.0 license text
+   from the authoritative source below and recheck the release manifest.
+
+Authoritative license text:
+https://www.apache.org/licenses/LICENSE-2.0
+
+MIT comparison reference:
+https://spdx.org/licenses/MIT.html

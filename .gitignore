@@ -1,0 +1,73 @@
+# Python environment and cache
+venv/
+.venv/
+env/
+.env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Original and processed datasets
+datasets/*
+
+# All generated research artifacts remain local by default.
+research_results/*
+results/*
+visualizations/*
+notebooks/
+.triora/
+synthetic-demo-output/
+
+# Legacy scripts that inspect or rewrite local research data
+/04_fix_thyroid.py
+/Untitled-1.py
+/Untitled-1.py.before_thyroid_fix.bak
+/Untitled-2.py
+/prepare_triora_final_validation.py
+/inspect_datasets.py/
+
+# Source-derived and patient-like outputs
+**/*research_dataset*.csv
+**/*software_input*.csv
+**/*patient*.csv
+**/*identifier*.csv
+**/*duplicate_rows_to_review*.csv
+**/*thyroid0387_inspected*.csv
+**/*thyroid0387_corrected*.csv
+**/*cleaned_named_columns*.csv
+**/*ingestion_runs*/**
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+credentials*.*
+secrets*.*
+secrets/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.orig
+*.swp
+*.swo
+Thumbs.db
+.DS_Store
+
+# Editor and operating-system files
+.vscode/
+
+# Explicit opt-in location for inputs with independently verified public rights.
+# Keep this exception narrow and review every committed file.
+!datasets/public-permitted/
+!datasets/public-permitted/**
